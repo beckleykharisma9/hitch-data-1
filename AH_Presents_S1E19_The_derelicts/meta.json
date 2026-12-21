@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E19_The_derelicts",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E19_The_derelicts.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E19_The_derelicts.srt",
+      "cues": 387,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:11:24Z"
+}
