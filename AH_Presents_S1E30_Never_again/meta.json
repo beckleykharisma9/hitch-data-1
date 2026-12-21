@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E30_Never_again",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E30_Never_again.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E30_Never_again.srt",
+      "cues": 324,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:47:06Z"
+}
