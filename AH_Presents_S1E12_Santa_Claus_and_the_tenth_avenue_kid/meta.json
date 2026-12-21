@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E12_Santa_Claus_and_the_tenth_avenue_kid.srt",
+      "cues": 387,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:54:33Z"
+}
