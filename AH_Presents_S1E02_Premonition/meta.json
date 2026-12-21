@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E02_Premonition",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E02_Premonition.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E02_Premonition.srt",
+      "cues": 366,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:30:23Z"
+}
