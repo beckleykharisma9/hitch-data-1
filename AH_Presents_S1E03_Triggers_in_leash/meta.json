@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E03_Triggers_in_leash",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E03_Triggers_in_leash.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E03_Triggers_in_leash.srt",
+      "cues": 363,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:32:56Z"
+}
