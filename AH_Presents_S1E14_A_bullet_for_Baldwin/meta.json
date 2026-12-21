@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E14_A_bullet_for_Baldwin",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E14_A_bullet_for_Baldwin.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E14_A_bullet_for_Baldwin.srt",
+      "cues": 330,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:59:20Z"
+}
