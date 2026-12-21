@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E08_Our_cook_s_a_treasure",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E08_Our_cook_s_a_treasure.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E08_Our_cook_s_a_treasure.srt",
+      "cues": 388,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:45:08Z"
+}
