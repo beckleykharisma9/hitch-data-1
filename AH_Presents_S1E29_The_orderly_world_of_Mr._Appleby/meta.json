@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E29_The_orderly_world_of_Mr._Appleby.srt",
+      "cues": 366,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:44:49Z"
+}
