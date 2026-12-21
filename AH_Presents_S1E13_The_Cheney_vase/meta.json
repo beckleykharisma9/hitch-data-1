@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E13_The_Cheney_vase",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E13_The_Cheney_vase.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E13_The_Cheney_vase.srt",
+      "cues": 337,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:57:03Z"
+}
