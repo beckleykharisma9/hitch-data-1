@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E21_Safe_conduct",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E21_Safe_conduct.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E21_Safe_conduct.srt",
+      "cues": 369,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:16:27Z"
+}
