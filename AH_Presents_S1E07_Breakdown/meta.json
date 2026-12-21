@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E07_Breakdown",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E07_Breakdown.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E07_Breakdown.srt",
+      "cues": 386,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T11:42:37Z"
+}
