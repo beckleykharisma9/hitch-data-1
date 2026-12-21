@@ -1,0 +1,20 @@
+{
+  "title": "AH_Presents_S1E28_Portrait_of_Jocelyn",
+  "description": "",
+  "tags": [],
+  "sourceFile": "AH_Presents_S1E28_Portrait_of_Jocelyn.avi",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "default",
+      "lang": "und",
+      "label": "Default",
+      "file": "subs/default.vtt",
+      "sourceFile": "AH_Presents_S1E28_Portrait_of_Jocelyn.srt",
+      "cues": 363,
+      "default": true
+    }
+  ],
+  "posterSource": "ffmpeg-fallback",
+  "createdAt": "2026-12-21T12:42:30Z"
+}
